@@ -52,13 +52,13 @@ def payment():
     mode = int(input("Enter your choice: "))
     if mode == 1:
         print("\n====================")
-        print("Payment Successful")
-        print("THANKS FOR COMING")
+        print("Payment Recieved")
+        print("THANKS FOR COMING-PLEASE VISIT US AGAIN")
     elif mode == 2:
         pin = input("Swipe your card\nENTER THE PIN: ")
         print("\n====================")
         print("Payment Successful")
-        print("THANKS FOR COMING")
+        print("THANKS FOR COMING-PLEASE VISIT US AGAIN")
     else:
         print("Invalid payment option!")
 petrol_management_system()
