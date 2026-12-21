@@ -61,5 +61,6 @@ def payment():
         print("THANKS FOR COMING")
     else:
         print("Invalid payment option!")
+petrol_management_system()
 
 
